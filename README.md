@@ -1,5 +1,7 @@
 # 🌧️ Philippine Weather Probability Observatory — Live Edition (v2.0)
 
+> 📝 **[Read the one-page decision memo](DECISION_MEMO.md)**: the recommendation, expected impact, risks and next step for decision-makers.
+
 > 🌐 **Try the live app: [fritzbriones.github.io/ph-weather-observatory](https://fritzbriones.github.io/ph-weather-observatory)**
 
 A live research observatory for rainfall forecast probabilities across **19 Philippine cities** in **Luzon, Visayas, and Mindanao**, with two strictly separated layers:
