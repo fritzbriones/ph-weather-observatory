@@ -37,7 +37,7 @@ BY_YEAR_URL = BASE + "/access/by-year/{year}/psv/GHCNh_{sid}_{year}.psv"
 
 COUNTRY_PREFIX = "RP"        # GHCN country code for the Philippines
 MAX_KM = 25.0                # a city with no station this close gets none
-CANDIDATES = 3               # stations tried per city when building the map
+CANDIDATES = 10              # stations tried per city when building the map
 FIRST_YEAR = 2024            # covers the retrospective benchmark (May 2024 on)
 LAST_YEAR = 2027             # covers the prospective window (to 29 May 2027)
 CHECK_YEAR = 2025            # a candidate must report rain in this year
