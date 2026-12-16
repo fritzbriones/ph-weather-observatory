@@ -1,0 +1,47 @@
+{
+  "status": "EXPLORATORY: retrospective period only (2024-05-01 to 2025-08-31); not a confirmatory test",
+  "generated_utc": "2026-12-16T16:55:27+00:00",
+  "bootstrap": {
+    "reps": 2000,
+    "seed": 20261120,
+    "unit": "common calendar day; macro mean over gauge cities"
+  },
+  "comparisons": {
+    "C_minus_A_max": {
+      "macro_mean_daily_brier_difference": -0.011989494422885398,
+      "ci_low": -0.024117491197210534,
+      "ci_high": -0.00033489562405989316,
+      "cities": 12
+    },
+    "B_minus_A_max": {
+      "macro_mean_daily_brier_difference": -0.006580657753710734,
+      "ci_low": -0.01786673576135822,
+      "ci_high": 0.004728254390065478,
+      "cities": 12
+    },
+    "C_minus_B_max": {
+      "macro_mean_daily_brier_difference": -0.005408836669174668,
+      "ci_low": -0.008937862487921406,
+      "ci_high": -0.001770328595680959,
+      "cities": 12
+    },
+    "C_minus_A_indep": {
+      "macro_mean_daily_brier_difference": -0.03536469134570671,
+      "ci_low": -0.043055623681557346,
+      "ci_high": -0.027322953843977107,
+      "cities": 12
+    },
+    "B_minus_A_indep": {
+      "macro_mean_daily_brier_difference": -0.02975323516332674,
+      "ci_low": -0.03540013198925877,
+      "ci_high": -0.023935619547655818,
+      "cities": 12
+    },
+    "C_minus_B_indep": {
+      "macro_mean_daily_brier_difference": -0.005611456182379963,
+      "ci_low": -0.009779561838413857,
+      "ci_high": -0.001516485793026198,
+      "cities": 12
+    }
+  }
+}
