@@ -69,6 +69,8 @@ The frozen results above are exploratory. A confirmatory test on new data is now
 - **Decision rule (as preregistered, Section 5 of the protocol):** two co-primary tests, H1 (B vs A) and H2 (C vs A), with Holm–Bonferroni adjustment at family-wise α = 0.05 (97.5% individual CIs, with unadjusted 95% CIs alongside); H3 (C vs B) is secondary. Each test is PASS if the upper bound of its adjusted CI is below zero, INCONCLUSIVE if the CI spans zero, and FAIL if the lower bound is above zero. Paired daily-block bootstrap, 10,000 resamples, seed 20261120.
 - **Notes for readers:** the frozen final-fold coefficients were trained on data to **11 July 2025** (10,416 hours per city; see `research/model_c_coefficients.csv`), not August 2025 as item P0-2 of the protocol states. Wet hours are ERA5 precipitation **> 0.1 mm**, the rule the frozen models were trained under, where Section 4.1 writes ≥ 0.1 mm. Both points are to be recorded in a dated OSF amendment; the locked protocol file is not edited.
 
+- **Rain gauges (exploratory):** a second Action (`.github/workflows/gauge-archive.yml`) archives daily station rainfall from NOAA GHCNh near each city in `gauge-archive/`, for a secondary comparison against ground observations. See `gauge-archive/README.md`.
+
 Until the window closes and is scored, **no claim of live forecast improvement is made or implied**, and the app does not display research-adjusted probabilities.
 (`research/PRE-REGISTRATION.md` is the earlier draft template, superseded by the locked protocol.)
 

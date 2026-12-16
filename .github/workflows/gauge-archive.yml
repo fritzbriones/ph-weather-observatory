@@ -1,0 +1,41 @@
+name: Daily rain-gauge archive (GHCNh)
+# Collects station rainfall observations near the 19 study cities from NOAA
+# GHCNh. Strictly additive: only writes gauge-archive/. Exploratory secondary
+# reference; the preregistered primary analysis against ERA5 is unchanged.
+on:
+  schedule:
+    - cron: "47 2 * * *"     # 10:47 Asia/Manila
+  workflow_dispatch: {}      # allows manual runs
+permissions:
+  contents: write
+  actions: write             # needed for the keep-alive step below
+concurrency:
+  group: prospect-archive    # shares the lock with the forecast archive so pushes never collide
+  cancel-in-progress: false
+jobs:
+  gauges:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect GHCNh rain-gauge data
+        id: collect
+        continue-on-error: true      # still commit the files that succeeded
+        run: python3 gauge-archive/collect_gauges.py
+      - name: Commit new gauge data
+        run: |
+          git config user.name "archive-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add gauge-archive/
+          git diff --cached --quiet && echo "no new data" && exit 0
+          git commit -m "gauge-archive: GHCNh update $(date -u +%F)"
+          git pull --rebase --quiet origin main
+          git push
+      - name: Keep the schedule alive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/gauge-archive.yml/enable"
+      - name: Report collection failure
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo "::error::Some gauge files could not be downloaded; the next run will retry them."
+          exit 1
