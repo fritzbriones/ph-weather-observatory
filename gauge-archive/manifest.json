@@ -1,0 +1,257 @@
+{
+  "files": {
+    "RPI0000RPLP_2024.csv": {
+      "city": "Legazpi",
+      "fetched_utc": "2026-12-16T15:58:05+00:00",
+      "raw_sha256": "d175914d7cc281a118f67e5551e87cbb2f4da4f23700b1569c457bc329d18a5e",
+      "rows": 2995,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_RPI0000RPLP_2024.psv"
+    },
+    "RPI0000RPLP_2025.csv": {
+      "city": "Legazpi",
+      "fetched_utc": "2026-12-16T15:58:05+00:00",
+      "raw_sha256": "9301348b24401c6bec6ffab5c9da21cb7c18128a05d4221f35c4c47a80ba4122",
+      "rows": 2984,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_RPI0000RPLP_2025.psv"
+    },
+    "RPI0000RPLP_2026.csv": {
+      "city": "Legazpi",
+      "fetched_utc": "2026-12-16T15:58:05+00:00",
+      "raw_sha256": "3254b2eb1a80c2124c519c891d476f42ab63f2737de44d4f822f33fca02537a2",
+      "rows": 1771,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_RPI0000RPLP_2026.psv"
+    },
+    "RPI0000RPUB_2024.csv": {
+      "city": "Baguio",
+      "fetched_utc": "2026-12-16T15:58:03+00:00",
+      "raw_sha256": "fe0727a6dd62b465d6b0e89c9eecff3cfbc248264a4bd589ba24210d51cc32cf",
+      "rows": 2979,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_RPI0000RPUB_2024.psv"
+    },
+    "RPI0000RPUB_2025.csv": {
+      "city": "Baguio",
+      "fetched_utc": "2026-12-16T15:58:04+00:00",
+      "raw_sha256": "ee2f10a951ddf02bcd08a6a92db44f5c725ebc477dcab2c51c882187903b2388",
+      "rows": 2999,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_RPI0000RPUB_2025.psv"
+    },
+    "RPI0000RPUB_2026.csv": {
+      "city": "Baguio",
+      "fetched_utc": "2026-12-16T15:58:04+00:00",
+      "raw_sha256": "d55da1d49b1c003d552b53340082c3dc1246f7d7f7228aaf1d70f3d697c84459",
+      "rows": 1719,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_RPI0000RPUB_2026.psv"
+    },
+    "RPI0000RPUQ_2024.csv": {
+      "city": "Vigan",
+      "fetched_utc": "2026-12-16T15:58:04+00:00",
+      "raw_sha256": "7fecdf8b4b02a437faaf2c5a8052a3c5fcf9f18ca5f7ebd0d0d9fef5dfb01399",
+      "rows": 3038,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_RPI0000RPUQ_2024.psv"
+    },
+    "RPI0000RPUQ_2025.csv": {
+      "city": "Vigan",
+      "fetched_utc": "2026-12-16T15:58:04+00:00",
+      "raw_sha256": "2d49ed467804f10f7519c3f203951c8208c9dd82d24d6d342587947c580a33f2",
+      "rows": 3057,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_RPI0000RPUQ_2025.psv"
+    },
+    "RPI0000RPUQ_2026.csv": {
+      "city": "Vigan",
+      "fetched_utc": "2026-12-16T15:58:05+00:00",
+      "raw_sha256": "b10f01c0ab30bf899723f286226e6fd56692d2e6ef94181fb43671c7f6fd828a",
+      "rows": 1750,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_RPI0000RPUQ_2026.psv"
+    },
+    "RPI0000RPUT_2024.csv": {
+      "city": "Tuguegarao",
+      "fetched_utc": "2026-12-16T15:58:06+00:00",
+      "raw_sha256": "e17ade39d1d5df46aa9f0672abce890f247f8a01b9c53ce7fdc9010aee906668",
+      "rows": 3123,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_RPI0000RPUT_2024.psv"
+    },
+    "RPI0000RPUT_2025.csv": {
+      "city": "Tuguegarao",
+      "fetched_utc": "2026-12-16T15:58:06+00:00",
+      "raw_sha256": "2d7073b679f1bc5a120d2de6399366057812c7ae3d8878b6388a86d423843d91",
+      "rows": 2841,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_RPI0000RPUT_2025.psv"
+    },
+    "RPI0000RPUT_2026.csv": {
+      "city": "Tuguegarao",
+      "fetched_utc": "2026-12-16T15:58:06+00:00",
+      "raw_sha256": "1eeb9286b5ec2398ceda0d3c25c5c9e62160d598a73510f83438b2c7b98ad0fa",
+      "rows": 1760,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_RPI0000RPUT_2026.psv"
+    },
+    "RPI0000RPVD_2024.csv": {
+      "city": "Dumaguete",
+      "fetched_utc": "2026-12-16T15:58:08+00:00",
+      "raw_sha256": "316d8214678bf537cfe8071d95c7297b20359c0e7aac0c0f5f90ea3db58b0e50",
+      "rows": 5319,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_RPI0000RPVD_2024.psv"
+    },
+    "RPI0000RPVD_2025.csv": {
+      "city": "Dumaguete",
+      "fetched_utc": "2026-12-16T15:58:08+00:00",
+      "raw_sha256": "e5985495606058374748d76667eb8fae5af9d36289597a943caa31126a96ae31",
+      "rows": 5636,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_RPI0000RPVD_2025.psv"
+    },
+    "RPI0000RPVD_2026.csv": {
+      "city": "Dumaguete",
+      "fetched_utc": "2026-12-16T15:58:08+00:00",
+      "raw_sha256": "0f68342e7e7f27b2ce2f7452e409b4ebc618176d163c4878a00cb1d37545d063",
+      "rows": 3468,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_RPI0000RPVD_2026.psv"
+    },
+    "RPI0000RPVM_2024.csv": {
+      "city": "Cebu City",
+      "fetched_utc": "2026-12-16T15:58:07+00:00",
+      "raw_sha256": "df5c83d76d01f83fd85ba2d9c49b33ad012ef7c02c9c546e6d4ad3cbceb0ae3b",
+      "rows": 8883,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_RPI0000RPVM_2024.psv"
+    },
+    "RPI0000RPVM_2025.csv": {
+      "city": "Cebu City",
+      "fetched_utc": "2026-12-16T15:58:07+00:00",
+      "raw_sha256": "92d6c310465b9c3d0d3514975c4940dde2faf3760704b20a9026c9095931d881",
+      "rows": 9034,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_RPI0000RPVM_2025.psv"
+    },
+    "RPI0000RPVM_2026.csv": {
+      "city": "Cebu City",
+      "fetched_utc": "2026-12-16T15:58:07+00:00",
+      "raw_sha256": "2ce42872095a0e9c158ad6bfb3776b084eec91ae5a6bb5cfee5a8c090825f13f",
+      "rows": 5548,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_RPI0000RPVM_2026.psv"
+    },
+    "RPM00098430_2024.csv": {
+      "city": "Manila",
+      "fetched_utc": "2026-12-16T15:58:02+00:00",
+      "raw_sha256": "6805cec3fae9a837ab6e8f62c741bc66025979db92aa1988fe7bdea36949329f",
+      "rows": 2939,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_RPM00098430_2024.psv"
+    },
+    "RPM00098430_2025.csv": {
+      "city": "Manila",
+      "fetched_utc": "2026-12-16T15:58:02+00:00",
+      "raw_sha256": "4665b81e17547458a289828a0c2fe92f5934ddb9fae8dc0f1432c624afa89033",
+      "rows": 2904,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_RPM00098430_2025.psv"
+    },
+    "RPM00098430_2026.csv": {
+      "city": "Manila",
+      "fetched_utc": "2026-12-16T15:58:02+00:00",
+      "raw_sha256": "4a815a1a5c7d6d7b70dbe6f8b0e92707a6a4abec4e12eb42c8b69f369131b636",
+      "rows": 1719,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_RPM00098430_2026.psv"
+    },
+    "RPM00098746_2024.csv": {
+      "city": "Cotabato City",
+      "fetched_utc": "2026-12-16T15:58:13+00:00",
+      "raw_sha256": "41abe04cab1b213b61add63e5ef5815a41bb8ecf957fc734998bddc677e0cd93",
+      "rows": 2870,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_RPM00098746_2024.psv"
+    },
+    "RPM00098746_2025.csv": {
+      "city": "Cotabato City",
+      "fetched_utc": "2026-12-16T15:58:13+00:00",
+      "raw_sha256": "b266fc743756ba8ffdd4e2b999bd5ba6986e63da4d0ac5e89bbba92648994857",
+      "rows": 2847,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_RPM00098746_2025.psv"
+    },
+    "RPM00098746_2026.csv": {
+      "city": "Cotabato City",
+      "fetched_utc": "2026-12-16T15:58:13+00:00",
+      "raw_sha256": "473b0362d23092ca61c1e172625a3efc0dac27ad8aa38d2b054deb1502700df1",
+      "rows": 1721,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_RPM00098746_2026.psv"
+    },
+    "RPM00098851_2024.csv": {
+      "city": "General Santos City",
+      "fetched_utc": "2026-12-16T15:58:11+00:00",
+      "raw_sha256": "aa25b97be8ae700405eb306b77edcaeb03d872858bd07a97e9c1c7b2e7fd7d48",
+      "rows": 5045,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_RPM00098851_2024.psv"
+    },
+    "RPM00098851_2025.csv": {
+      "city": "General Santos City",
+      "fetched_utc": "2026-12-16T15:58:11+00:00",
+      "raw_sha256": "fc47d4b89441b6a9edc74f2156c8ebe263994bbbb75a7b3333273582bba1f963",
+      "rows": 5004,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_RPM00098851_2025.psv"
+    },
+    "RPM00098851_2026.csv": {
+      "city": "General Santos City",
+      "fetched_utc": "2026-12-16T15:58:11+00:00",
+      "raw_sha256": "16bdd506cc273dea8de55f67a63822ab931cb11f242dbf6e620807639599db45",
+      "rows": 2231,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_RPM00098851_2026.psv"
+    },
+    "RPU098752-1_2024.csv": {
+      "city": "Butuan City",
+      "fetched_utc": "2026-12-16T15:58:12+00:00",
+      "raw_sha256": "c8abb6da1484855dfee9a5430cc8636996871afe0d26027f5ebf8ae9655a86ef",
+      "rows": 2901,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_RPU098752-1_2024.psv"
+    },
+    "RPU098752-1_2025.csv": {
+      "city": "Butuan City",
+      "fetched_utc": "2026-12-16T15:58:12+00:00",
+      "raw_sha256": "e1776798e57a3141375432f6ebaa022127f1c2906f61e4c2ac771a585f381dc2",
+      "rows": 2503,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_RPU098752-1_2025.psv"
+    },
+    "RPU098752-1_2026.csv": {
+      "city": "Butuan City",
+      "fetched_utc": "2026-12-16T15:58:12+00:00",
+      "raw_sha256": "51e9382795ceae421813c4d14c98846d469b503e7c1cdf63a10095362fbf1032",
+      "rows": 1584,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_RPU098752-1_2026.psv"
+    },
+    "RPU098753-1_2024.csv": {
+      "city": "Davao City",
+      "fetched_utc": "2026-12-16T15:58:09+00:00",
+      "raw_sha256": "3f7f14282bdc587de76d6ce739a5d365c1d2b472a8671ba47ec66afd939b201f",
+      "rows": 8743,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_RPU098753-1_2024.psv"
+    },
+    "RPU098753-1_2025.csv": {
+      "city": "Davao City",
+      "fetched_utc": "2026-12-16T15:58:09+00:00",
+      "raw_sha256": "86812de7340ebf7dd75666088d88129f5c3fd4e0de76591188c8801114cc3be1",
+      "rows": 8739,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_RPU098753-1_2025.psv"
+    },
+    "RPU098753-1_2026.csv": {
+      "city": "Davao City",
+      "fetched_utc": "2026-12-16T15:58:09+00:00",
+      "raw_sha256": "55916f0000ef264c40bfcfec1be5db82b8d08094f1536ccdef2f841cbba3cbc7",
+      "rows": 5357,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_RPU098753-1_2026.psv"
+    },
+    "RPU098836-1_2024.csv": {
+      "city": "Zamboanga City",
+      "fetched_utc": "2026-12-16T15:58:10+00:00",
+      "raw_sha256": "1ef4143c5211745542ac32de45c9f5c4e08d7fb4ade238b47875f894c74c68f8",
+      "rows": 6186,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_RPU098836-1_2024.psv"
+    },
+    "RPU098836-1_2025.csv": {
+      "city": "Zamboanga City",
+      "fetched_utc": "2026-12-16T15:58:10+00:00",
+      "raw_sha256": "fedf22d5cd4d0e019e3e98f84d829ae59c53bf883edac2b5fc7a1cfa33d91195",
+      "rows": 6899,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_RPU098836-1_2025.psv"
+    },
+    "RPU098836-1_2026.csv": {
+      "city": "Zamboanga City",
+      "fetched_utc": "2026-12-16T15:58:10+00:00",
+      "raw_sha256": "c15f5ac531f1d49ac56eb11c11c1f6077e7dfad31251982038a2e904fe5c1c30",
+      "rows": 4231,
+      "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_RPU098836-1_2026.psv"
+    }
+  },
+  "source": "NOAA NCEI GHCNh v1, https://doi.org/10.25921/jp3d-3v19 (times in UTC)"
+}
