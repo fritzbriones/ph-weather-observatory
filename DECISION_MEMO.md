@@ -21,7 +21,7 @@ In the historical (exploratory) evaluation, Model C improved the macro daily Bri
 - ERA5 is a gridded reference, not station ground truth, and lead-time provenance of the archived series cannot be verified.
 
 ## Decision rule (declared in advance)
-At the close of the prospective window (**1 December 2026 – 29 May 2027**, Asia/Manila), adopt Model C if the 95% CI of the C-live minus A-live macro daily Brier difference lies **entirely below zero**. Otherwise, keep raw probabilities and report the null result.
+At the close of the prospective window (**1 December 2026 – 29 May 2027**, Asia/Manila), score the two co-primary tests in the preregistered protocol: H1 (Model B vs raw) and H2 (Model C vs raw), with Holm–Bonferroni adjustment (97.5% individual CIs). A test **passes** if the upper bound of its adjusted CI is below zero. Adopt Model C only if H2 passes; report H1 and the secondary comparison H3 (C vs B) whatever the outcome. If H2 is inconclusive or fails, keep raw probabilities and publish the result.
 
 ## Next step
 Let the automated archive run through the window, score it with the frozen models, and publish the outcome whichever way it goes (OSF registration doi:10.17605/OSF.IO/HYS58).
