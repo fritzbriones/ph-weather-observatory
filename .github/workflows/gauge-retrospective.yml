@@ -1,0 +1,35 @@
+name: Retrospective gauge comparison (exploratory, manual)
+# Rebuilds the 2024-05..2025-08 rolling-origin benchmark and scores Models A, B
+# and C against GHCNh rain gauges. Retrospective period only; never reads the
+# prospective window. Writes only gauge-archive/results/.
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: prospect-archive
+  cancel-in-progress: false
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install analysis libraries
+        run: pip install pandas==2.2.3 numpy==2.1.3 scipy==1.14.1 scikit-learn==1.5.2
+      - name: Verify frozen artifacts
+        run: python3 research/verify_frozen_artifacts.py verify
+      - name: Score against gauges (retrospective)
+        run: python3 gauge-archive/score_retrospective.py
+      - name: Commit results
+        run: |
+          git config user.name "archive-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add gauge-archive/results/
+          git diff --cached --quiet && echo "no change" && exit 0
+          git commit -m "gauge-archive: retrospective gauge comparison $(date -u +%F)"
+          git pull --rebase --quiet origin main
+          git push
