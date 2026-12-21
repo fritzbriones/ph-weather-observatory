@@ -1,0 +1,457 @@
+forecast_valid_time_local,city,lat,lon,fetched_at_utc,source_api,precipitation_probability,temperature_2m,relative_humidity_2m,cloud_cover
+2026-12-21T00:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,27.5,70,23
+2026-12-21T01:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,27.1,74,42
+2026-12-21T02:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,27.4,73,35
+2026-12-21T03:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,27.0,76,31
+2026-12-21T04:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,26.9,75,67
+2026-12-21T05:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,26.6,77,100
+2026-12-21T06:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,26.5,75,13
+2026-12-21T07:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,26.7,74,36
+2026-12-21T08:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,28.1,70,24
+2026-12-21T09:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,11,29.4,61,52
+2026-12-21T10:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,21,30.2,58,39
+2026-12-21T11:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,33,31.4,52,36
+2026-12-21T12:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,47,32.1,49,55
+2026-12-21T13:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,62,31.0,54,80
+2026-12-21T14:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,75,31.0,53,100
+2026-12-21T15:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,87,26.5,78,100
+2026-12-21T16:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,96,26.8,81,96
+2026-12-21T17:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,100,26.7,81,100
+2026-12-21T18:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,95,26.5,81,100
+2026-12-21T19:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,85,26.4,81,98
+2026-12-21T20:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,73,25.8,93,100
+2026-12-21T21:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,61,25.6,93,81
+2026-12-21T22:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,48,25.3,93,32
+2026-12-21T23:00,Manila,14.5995,120.9842,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,37,25.2,92,47
+2026-12-21T00:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,26.8,72,34
+2026-12-21T01:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,26.4,76,53
+2026-12-21T02:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,26.8,74,39
+2026-12-21T03:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,26.3,77,29
+2026-12-21T04:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,26.2,77,66
+2026-12-21T05:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,26.0,77,95
+2026-12-21T06:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,25.8,78,15
+2026-12-21T07:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,25.9,78,42
+2026-12-21T08:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,27.8,70,24
+2026-12-21T09:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,11,28.9,64,25
+2026-12-21T10:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,24,29.9,60,33
+2026-12-21T11:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,33,31.0,55,25
+2026-12-21T12:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,33,31.2,51,73
+2026-12-21T13:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,30,29.9,61,81
+2026-12-21T14:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,33,30.3,55,98
+2026-12-21T15:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,51,27.1,74,96
+2026-12-21T16:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,76,26.8,75,99
+2026-12-21T17:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,94,26.6,81,100
+2026-12-21T18:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,100,26.4,84,100
+2026-12-21T19:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,99,26.0,88,100
+2026-12-21T20:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,96,25.4,94,100
+2026-12-21T21:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,90,25.1,94,95
+2026-12-21T22:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,81,24.9,93,71
+2026-12-21T23:00,Quezon City,14.676,121.0437,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,73,24.7,92,69
+2026-12-21T00:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,15.2,91,2
+2026-12-21T01:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,14.7,91,21
+2026-12-21T02:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,14.5,91,30
+2026-12-21T03:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,14.1,90,26
+2026-12-21T04:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,14.0,90,38
+2026-12-21T05:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,14.0,90,20
+2026-12-21T06:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,13.7,91,27
+2026-12-21T07:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,14.7,88,25
+2026-12-21T08:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,17.8,79,30
+2026-12-21T09:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,5,19.8,69,47
+2026-12-21T10:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,12,21.4,63,45
+2026-12-21T11:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,25,22.4,58,32
+2026-12-21T12:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,49,21.8,64,62
+2026-12-21T13:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,79,19.7,80,86
+2026-12-21T14:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,100,20.7,74,41
+2026-12-21T15:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,100,20.4,78,58
+2026-12-21T16:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,100,19.8,82,55
+2026-12-21T17:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,92,18.5,90,41
+2026-12-21T18:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,73,17.5,93,100
+2026-12-21T19:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,47,17.6,87,100
+2026-12-21T20:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,27,18.0,87,57
+2026-12-21T21:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,18,17.4,83,96
+2026-12-21T22:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,15,17.0,82,100
+2026-12-21T23:00,Baguio,16.4155,120.5949,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,12,16.9,83,100
+2026-12-21T00:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,25.3,78,13
+2026-12-21T01:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,25.2,77,33
+2026-12-21T02:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,25.0,78,86
+2026-12-21T03:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.9,78,84
+2026-12-21T04:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.9,77,50
+2026-12-21T05:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.7,78,45
+2026-12-21T06:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.6,79,28
+2026-12-21T07:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.9,79,36
+2026-12-21T08:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,27.2,65,27
+2026-12-21T09:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,28.4,61,24
+2026-12-21T10:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,6,29.4,58,30
+2026-12-21T11:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,8,30.1,56,27
+2026-12-21T12:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,9,30.8,53,25
+2026-12-21T13:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,9,30.7,52,43
+2026-12-21T14:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,8,31.0,49,32
+2026-12-21T15:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,6,30.2,52,23
+2026-12-21T16:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,29.2,55,30
+2026-12-21T17:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,28.0,58,34
+2026-12-21T18:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,27.2,59,34
+2026-12-21T19:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,26.9,60,53
+2026-12-21T20:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,27.5,58,86
+2026-12-21T21:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,7,27.2,58,45
+2026-12-21T22:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,13,26.7,61,34
+2026-12-21T23:00,Vigan,17.573,120.389,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,16,26.5,61,28
+2026-12-21T00:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,97,25.2,94,96
+2026-12-21T01:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,98,24.3,97,64
+2026-12-21T02:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,98,24.3,97,100
+2026-12-21T03:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,98,24.3,98,100
+2026-12-21T04:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,97,24.0,99,100
+2026-12-21T05:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,96,24.2,97,100
+2026-12-21T06:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,96,23.8,97,100
+2026-12-21T07:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,97,23.6,97,99
+2026-12-21T08:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,98,25.0,96,100
+2026-12-21T09:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,98,25.8,93,100
+2026-12-21T10:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,99,25.7,90,99
+2026-12-21T11:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,98,25.4,91,79
+2026-12-21T12:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,95,26.2,85,100
+2026-12-21T13:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,92,26.3,85,100
+2026-12-21T14:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,90,25.3,86,100
+2026-12-21T15:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,94,25.6,87,81
+2026-12-21T16:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,100,25.7,86,99
+2026-12-21T17:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,96,25.1,89,99
+2026-12-21T18:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,70,24.7,93,77
+2026-12-21T19:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,35,25.3,92,15
+2026-12-21T20:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,12,25.5,93,15
+2026-12-21T21:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,14,25.8,88,28
+2026-12-21T22:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,28,26.0,83,33
+2026-12-21T23:00,Legazpi,13.1462,123.736,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,41,26.3,80,20
+2026-12-21T00:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,61,24.4,94,42
+2026-12-21T01:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,61,24.6,92,39
+2026-12-21T02:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,63,24.9,89,100
+2026-12-21T03:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,74,24.7,91,100
+2026-12-21T04:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,89,24.7,93,100
+2026-12-21T05:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,98,24.6,94,100
+2026-12-21T06:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,98,24.5,94,100
+2026-12-21T07:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,92,24.5,94,100
+2026-12-21T08:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,88,25.8,87,100
+2026-12-21T09:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,89,26.5,86,100
+2026-12-21T10:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,92,26.2,86,99
+2026-12-21T11:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,90,25.9,87,100
+2026-12-21T12:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,81,25.9,92,100
+2026-12-21T13:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,67,27.7,83,99
+2026-12-21T14:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,55,26.8,82,100
+2026-12-21T15:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,46,26.6,82,80
+2026-12-21T16:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,39,27.1,78,100
+2026-12-21T17:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,31,26.2,82,99
+2026-12-21T18:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,21,25.7,86,92
+2026-12-21T19:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,10,25.5,86,95
+2026-12-21T20:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,26.1,83,100
+2026-12-21T21:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,25.8,83,69
+2026-12-21T22:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,25.6,83,9
+2026-12-21T23:00,Naga,13.6218,123.1957,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.9,84,10
+2026-12-21T00:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,21,23.5,89,35
+2026-12-21T01:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,48,23.3,88,54
+2026-12-21T02:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,71,23.3,90,100
+2026-12-21T03:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,85,22.8,94,100
+2026-12-21T04:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,94,22.9,95,63
+2026-12-21T05:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,100,22.9,95,100
+2026-12-21T06:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,100,22.7,94,100
+2026-12-21T07:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,97,22.8,93,100
+2026-12-21T08:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,94,23.7,90,100
+2026-12-21T09:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,94,23.8,89,100
+2026-12-21T10:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,96,24.2,89,100
+2026-12-21T11:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,96,24.6,89,98
+2026-12-21T12:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,94,25.3,85,100
+2026-12-21T13:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,91,25.1,82,98
+2026-12-21T14:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,88,25.7,82,87
+2026-12-21T15:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,84,25.4,80,99
+2026-12-21T16:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,81,24.4,84,100
+2026-12-21T17:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,80,23.9,87,100
+2026-12-21T18:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,85,23.2,92,100
+2026-12-21T19:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,94,22.9,94,100
+2026-12-21T20:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,100,22.8,95,100
+2026-12-21T21:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,100,22.6,95,100
+2026-12-21T22:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,100,22.4,96,100
+2026-12-21T23:00,Tuguegarao,17.6133,121.7247,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,96,22.5,96,100
+2026-12-21T00:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,11,25.4,93,30
+2026-12-21T01:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,7,25.4,93,23
+2026-12-21T02:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,25.1,93,23
+2026-12-21T03:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,24.9,93,13
+2026-12-21T04:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,24.7,92,13
+2026-12-21T05:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.5,93,20
+2026-12-21T06:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.6,93,23
+2026-12-21T07:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,25.8,89,14
+2026-12-21T08:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,27.8,77,15
+2026-12-21T09:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,11,28.3,74,19
+2026-12-21T10:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,26,28.9,71,23
+2026-12-21T11:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,35,29.3,69,20
+2026-12-21T12:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,33,29.8,67,12
+2026-12-21T13:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,26,30.2,64,5
+2026-12-21T14:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,18,30.5,59,1
+2026-12-21T15:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,11,30.0,60,4
+2026-12-21T16:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,5,29.3,64,3
+2026-12-21T17:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,28.2,70,1
+2026-12-21T18:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,27.3,76,2
+2026-12-21T19:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,27.0,77,3
+2026-12-21T20:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,26.8,77,14
+2026-12-21T21:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,26.6,80,25
+2026-12-21T22:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,26.3,82,30
+2026-12-21T23:00,Cebu City,10.3157,123.8857,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,26.0,82,41
+2026-12-21T00:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,13,25.9,86,37
+2026-12-21T01:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,21,25.2,90,86
+2026-12-21T02:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,25,25.0,88,15
+2026-12-21T03:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,19,24.6,89,11
+2026-12-21T04:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,8,24.5,88,22
+2026-12-21T05:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.5,88,13
+2026-12-21T06:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.6,88,22
+2026-12-21T07:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,25.4,86,23
+2026-12-21T08:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,28.1,76,10
+2026-12-21T09:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,23,29.3,70,13
+2026-12-21T10:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,55,30.3,66,11
+2026-12-21T11:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,78,31.4,61,10
+2026-12-21T12:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,85,31.9,57,17
+2026-12-21T13:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,82,31.8,55,14
+2026-12-21T14:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,73,32.6,50,12
+2026-12-21T15:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,54,31.6,53,22
+2026-12-21T16:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,29,30.4,58,13
+2026-12-21T17:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,10,29.1,64,2
+2026-12-21T18:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,28.1,70,2
+2026-12-21T19:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,27.6,72,5
+2026-12-21T20:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,28.0,70,34
+2026-12-21T21:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,27.4,74,26
+2026-12-21T22:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,26.9,76,20
+2026-12-21T23:00,Iloilo City,10.72,122.5611,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,6,26.6,79,19
+2026-12-21T00:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,9,26.7,80,13
+2026-12-21T01:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,10,26.5,81,23
+2026-12-21T02:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,10,26.1,79,9
+2026-12-21T03:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,8,25.7,79,2
+2026-12-21T04:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,25.5,80,2
+2026-12-21T05:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,25.2,80,1
+2026-12-21T06:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,25.1,81,1
+2026-12-21T07:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,26.8,75,3
+2026-12-21T08:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,29.6,63,6
+2026-12-21T09:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,6,31.3,55,9
+2026-12-21T10:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,13,32.5,50,6
+2026-12-21T11:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,22,33.3,47,15
+2026-12-21T12:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,37,33.6,45,19
+2026-12-21T13:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,55,33.3,47,12
+2026-12-21T14:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,61,33.3,45,16
+2026-12-21T15:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,46,32.5,48,40
+2026-12-21T16:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,21,31.4,52,12
+2026-12-21T17:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,29.9,58,9
+2026-12-21T18:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,28.5,66,19
+2026-12-21T19:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,28.1,68,19
+2026-12-21T20:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,28.3,64,29
+2026-12-21T21:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,28.1,64,24
+2026-12-21T22:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,27.8,66,9
+2026-12-21T23:00,Bacolod,10.6765,122.951,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,27.6,67,8
+2026-12-21T00:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,18,24.2,94,45
+2026-12-21T01:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,10,24.1,92,60
+2026-12-21T02:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,6,24.0,93,43
+2026-12-21T03:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,11,23.8,92,15
+2026-12-21T04:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,20,23.5,94,16
+2026-12-21T05:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,24,23.9,94,28
+2026-12-21T06:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,17,23.4,96,12
+2026-12-21T07:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,6,25.2,88,13
+2026-12-21T08:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,27.2,81,31
+2026-12-21T09:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,21,27.5,80,25
+2026-12-21T10:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,47,28.3,77,33
+2026-12-21T11:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,63,29.6,68,17
+2026-12-21T12:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,59,30.3,60,24
+2026-12-21T13:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,45,30.3,59,27
+2026-12-21T14:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,33,29.9,59,27
+2026-12-21T15:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,27,28.5,66,28
+2026-12-21T16:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,22,27.4,75,24
+2026-12-21T17:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,18,26.5,79,16
+2026-12-21T18:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,13,25.6,82,5
+2026-12-21T19:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,9,25.2,83,12
+2026-12-21T20:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,6,25.7,82,5
+2026-12-21T21:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,25.5,82,12
+2026-12-21T22:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,3,25.3,82,10
+2026-12-21T23:00,Tacloban,11.2431,125.1761,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,25.3,82,9
+2026-12-21T00:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.4,95,5
+2026-12-21T01:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.1,96,2
+2026-12-21T02:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.2,97,9
+2026-12-21T03:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,19,24.0,97,13
+2026-12-21T04:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,45,23.9,97,3
+2026-12-21T05:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,61,23.8,96,25
+2026-12-21T06:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,59,23.9,97,34
+2026-12-21T07:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,47,24.4,94,54
+2026-12-21T08:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,37,26.6,93,20
+2026-12-21T09:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,32,27.8,84,20
+2026-12-21T10:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,28,29.2,74,20
+2026-12-21T11:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,24,30.4,64,20
+2026-12-21T12:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,20,31.1,59,24
+2026-12-21T13:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,16,31.3,56,26
+2026-12-21T14:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,14,31.2,56,18
+2026-12-21T15:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,14,30.5,58,10
+2026-12-21T16:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,15,29.5,64,3
+2026-12-21T17:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,14,27.8,74,2
+2026-12-21T18:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,10,26.6,77,2
+2026-12-21T19:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,26.0,81,18
+2026-12-21T20:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,25.7,84,94
+2026-12-21T21:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,26.0,82,73
+2026-12-21T22:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,25.7,81,13
+2026-12-21T23:00,Calbayog,12.0667,124.6,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,25.3,83,2
+2026-12-21T00:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,13,25.9,90,39
+2026-12-21T01:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,16,25.9,92,63
+2026-12-21T02:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,16,25.5,92,62
+2026-12-21T03:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,12,25.0,92,73
+2026-12-21T04:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,7,24.4,90,60
+2026-12-21T05:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,24.2,87,28
+2026-12-21T06:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.2,90,7
+2026-12-21T07:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,26.0,89,1
+2026-12-21T08:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,27.5,82,1
+2026-12-21T09:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,28.0,76,7
+2026-12-21T10:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,28.6,73,20
+2026-12-21T11:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,29.1,70,42
+2026-12-21T12:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,5,29.4,71,16
+2026-12-21T13:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,8,29.0,74,20
+2026-12-21T14:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,10,29.4,70,34
+2026-12-21T15:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,8,29.2,72,19
+2026-12-21T16:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,29.0,71,27
+2026-12-21T17:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,28.4,73,17
+2026-12-21T18:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,3,27.7,72,9
+2026-12-21T19:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,6,27.7,72,32
+2026-12-21T20:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,10,27.8,73,15
+2026-12-21T21:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,12,27.1,78,9
+2026-12-21T22:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,15,26.7,81,9
+2026-12-21T23:00,Dumaguete,9.3061,123.2969,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,22,26.4,84,10
+2026-12-21T00:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,24.2,81,15
+2026-12-21T01:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,23.7,81,45
+2026-12-21T02:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.2,80,24
+2026-12-21T03:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,23.8,79,12
+2026-12-21T04:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,5,23.2,80,9
+2026-12-21T05:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,6,22.8,80,16
+2026-12-21T06:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,3,22.5,81,24
+2026-12-21T07:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.7,79,17
+2026-12-21T08:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,26.7,70,20
+2026-12-21T09:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,15,27.8,69,21
+2026-12-21T10:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,36,28.7,65,28
+2026-12-21T11:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,53,29.0,67,51
+2026-12-21T12:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,62,29.1,68,79
+2026-12-21T13:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,67,28.8,71,77
+2026-12-21T14:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,69,29.8,63,20
+2026-12-21T15:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,69,29.6,65,24
+2026-12-21T16:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,65,27.8,74,55
+2026-12-21T17:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,59,25.9,84,90
+2026-12-21T18:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,48,25.4,84,54
+2026-12-21T19:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,34,25.2,82,46
+2026-12-21T20:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,22,25.8,76,18
+2026-12-21T21:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,13,25.4,79,7
+2026-12-21T22:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,5,25.1,80,14
+2026-12-21T23:00,Davao City,7.1907,125.4553,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.9,81,22
+2026-12-21T00:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,6,26.2,82,12
+2026-12-21T01:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,3,25.8,82,6
+2026-12-21T02:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,25.6,81,11
+2026-12-21T03:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,25.0,83,16
+2026-12-21T04:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.5,83,69
+2026-12-21T05:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,23.9,84,63
+2026-12-21T06:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,23.7,84,23
+2026-12-21T07:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,25.7,73,14
+2026-12-21T08:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,28.4,60,2
+2026-12-21T09:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,30.3,58,1
+2026-12-21T10:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,31.9,54,1
+2026-12-21T11:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,32.5,53,1
+2026-12-21T12:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,32.0,57,9
+2026-12-21T13:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,31.3,58,13
+2026-12-21T14:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,31.7,59,3
+2026-12-21T15:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,7,31.0,62,4
+2026-12-21T16:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,18,30.4,64,6
+2026-12-21T17:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,25,29.7,67,9
+2026-12-21T18:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,27,28.9,70,20
+2026-12-21T19:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,26,28.4,72,13
+2026-12-21T20:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,24,28.6,70,5
+2026-12-21T21:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,21,28.0,73,5
+2026-12-21T22:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,16,27.5,75,12
+2026-12-21T23:00,Cagayan de Oro,8.5483,124.6639,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,12,27.2,77,12
+2026-12-21T00:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,19,27.0,86,25
+2026-12-21T01:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,15,26.6,90,90
+2026-12-21T02:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,12,26.6,86,95
+2026-12-21T03:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,11,26.4,86,92
+2026-12-21T04:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,9,26.7,74,70
+2026-12-21T05:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,8,26.6,68,51
+2026-12-21T06:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,5,26.4,66,78
+2026-12-21T07:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,27.8,62,67
+2026-12-21T08:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,29.6,66,15
+2026-12-21T09:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,30.7,62,6
+2026-12-21T10:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,31.3,59,2
+2026-12-21T11:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,31.7,58,1
+2026-12-21T12:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,26,31.9,57,4
+2026-12-21T13:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,56,31.8,58,55
+2026-12-21T14:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,78,32.0,56,77
+2026-12-21T15:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,85,31.5,56,85
+2026-12-21T16:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,84,30.8,58,86
+2026-12-21T17:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,75,30.1,60,76
+2026-12-21T18:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,53,29.3,64,29
+2026-12-21T19:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,22,28.7,67,3
+2026-12-21T20:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,28.6,67,1
+2026-12-21T21:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,27.8,69,7
+2026-12-21T22:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,27.3,71,2
+2026-12-21T23:00,Zamboanga City,6.9214,122.079,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,27.0,73,4
+2026-12-21T00:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,3,28.3,64,45
+2026-12-21T01:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,3,27.8,67,27
+2026-12-21T02:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,27.5,67,20
+2026-12-21T03:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,26.9,69,13
+2026-12-21T04:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,26.8,68,5
+2026-12-21T05:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,26.7,68,3
+2026-12-21T06:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,3,26.5,68,18
+2026-12-21T07:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,28.4,62,59
+2026-12-21T08:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,30.7,54,60
+2026-12-21T09:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,32.0,50,70
+2026-12-21T10:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,33.4,46,26
+2026-12-21T11:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,34.4,43,22
+2026-12-21T12:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,35.3,39,20
+2026-12-21T13:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,35.7,38,75
+2026-12-21T14:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,36.6,33,11
+2026-12-21T15:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,36.3,33,13
+2026-12-21T16:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,34.4,39,6
+2026-12-21T17:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,32.3,46,2
+2026-12-21T18:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,31.6,46,3
+2026-12-21T19:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,30.6,53,5
+2026-12-21T20:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,30.4,56,10
+2026-12-21T21:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,29.6,61,20
+2026-12-21T22:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,3,28.6,67,32
+2026-12-21T23:00,General Santos City,6.1164,125.1717,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,28.3,69,33
+2026-12-21T00:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,6,23.4,94,1
+2026-12-21T01:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,3,22.6,96,5
+2026-12-21T02:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,22.3,95,65
+2026-12-21T03:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,21.9,96,90
+2026-12-21T04:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,22.0,95,67
+2026-12-21T05:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,22.0,93,21
+2026-12-21T06:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,3,22.2,93,16
+2026-12-21T07:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,7,24.2,87,27
+2026-12-21T08:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,12,26.7,75,12
+2026-12-21T09:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,19,28.4,68,47
+2026-12-21T10:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,27,29.5,62,100
+2026-12-21T11:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,33,29.9,62,27
+2026-12-21T12:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,32,31.0,57,25
+2026-12-21T13:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,29,32.0,52,45
+2026-12-21T14:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,33,31.9,53,31
+2026-12-21T15:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,52,29.7,63,100
+2026-12-21T16:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,78,28.7,70,91
+2026-12-21T17:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,92,27.5,81,69
+2026-12-21T18:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,86,26.9,86,87
+2026-12-21T19:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,69,26.5,88,27
+2026-12-21T20:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,51,25.6,95,20
+2026-12-21T21:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,34,25.4,95,4
+2026-12-21T22:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,17,25.0,96,13
+2026-12-21T23:00,Butuan City,8.9477,125.5426,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,24.7,97,17
+2026-12-21T00:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,25.3,90,1
+2026-12-21T01:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,1,24.9,87,0
+2026-12-21T02:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,24.1,89,16
+2026-12-21T03:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,23.8,89,12
+2026-12-21T04:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,23.6,88,2
+2026-12-21T05:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,23.5,87,45
+2026-12-21T06:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,23.5,85,66
+2026-12-21T07:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,25.7,77,77
+2026-12-21T08:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,27.8,69,4
+2026-12-21T09:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,29.3,63,7
+2026-12-21T10:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,30.5,60,3
+2026-12-21T11:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,0,31.5,57,1
+2026-12-21T12:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,4,32.1,55,1
+2026-12-21T13:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,11,32.5,55,3
+2026-12-21T14:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,20,32.8,52,3
+2026-12-21T15:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,35,32.5,54,12
+2026-12-21T16:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,53,31.3,60,24
+2026-12-21T17:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,61,29.0,76,13
+2026-12-21T18:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,50,27.9,81,34
+2026-12-21T19:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,29,27.5,84,14
+2026-12-21T20:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,12,27.0,88,18
+2026-12-21T21:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,5,26.3,91,20
+2026-12-21T22:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,3,26.6,84,17
+2026-12-21T23:00,Cotabato City,7.2244,124.2419,2026-12-21T23:13:03.255584+00:00,https://historical-forecast-api.open-meteo.com/v1/forecast,2,26.4,77,10
