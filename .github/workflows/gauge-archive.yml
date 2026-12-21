@@ -2,13 +2,14 @@ name: Daily rain-gauge archive (GHCNh)
 # Collects station rainfall observations near the 19 study cities from NOAA
 # GHCNh. Strictly additive: only writes gauge-archive/. Exploratory secondary
 # reference; the preregistered primary analysis against ERA5 is unchanged.
+# Daily schedule switched off on 2026-12-21: GHCNh synoptic reports usually omit
+# the rain amount when no rain fell, so these records cannot give a fair gauge
+# comparison (see gauge-archive/results/README.md). Kept for manual runs and for
+# a later switch to a source with explicit dry periods (e.g. DOST-ASTI gauges).
 on:
-  schedule:
-    - cron: "47 2 * * *"     # 10:47 Asia/Manila
-  workflow_dispatch: {}      # allows manual runs
+  workflow_dispatch: {}      # manual runs only
 permissions:
   contents: write
-  actions: write             # needed for the keep-alive step below
 concurrency:
   group: prospect-archive    # shares the lock with the forecast archive so pushes never collide
   cancel-in-progress: false
@@ -30,10 +31,6 @@ jobs:
           git commit -m "gauge-archive: GHCNh update $(date -u +%F)"
           git pull --rebase --quiet origin main
           git push
-      - name: Keep the schedule alive
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/gauge-archive.yml/enable"
       - name: Report collection failure
         if: steps.collect.outcome == 'failure'
         run: |
